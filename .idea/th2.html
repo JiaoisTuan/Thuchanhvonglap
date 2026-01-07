@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let total = 0;
+    let num;
+
+    while (true) {
+        num = Number(prompt("Enter a number (-1 to stop):"));
+
+        if (num === -1) {
+            break;
+        }
+
+        alert(num);
+        total += num;
+    }
+
+    alert("Total = " + total);
+</script>
+
+
+</body>
+</html>

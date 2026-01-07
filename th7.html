@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+
+        <style>
+        table { border-collapse: collapse; text-align: center; width: 600px; }
+        td { padding: 10px; font-weight: bold; border: 1px solid #ccc; transition: 0.3s; }
+
+
+        .chan { background-color: #e3f2fd; color: #1565c0; }
+        .le { background-color: #ffebee; color: #c62828; }
+
+        td:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+            z-index: 1;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+
+        .chan:hover {
+            background-color: #2196f3 !important;
+            color: white !important;
+        }
+
+
+        .le:hover {
+            background-color: #f44336 !important;
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+<script>
+    let sout = "<table border='1' width='300' cellspacing='0'>"
+    let i = 2
+    let j = 1
+    for (i = 2; i <= 10; i++) {
+        sout = sout + "<tr>";
+        for (j = 1; j <= 10; j++) {
+            if(i*j%2===0) {
+                sout = sout + "<td class='chan' >" + i + "x" + j + "=" + i * j + "</td>";
+            }else{
+                sout = sout + "<td class='le' >" +  i + "x" + j + "=" + i * j + "</td>";
+            }
+            }
+
+        sout += "</tr>"
+    }
+    sout += "</table>"
+    document.write(sout)
+</script>
+</body>
+</html>
